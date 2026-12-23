@@ -1,0 +1,9 @@
+{
+  "session_id": "session-f76e5148-d6bf-4c4c-b4b6-adb790459ea5",
+  "title": "协助小说写作克服卡点",
+  "created": "2026-12-08 11:31:04",
+  "cwd": "/Users/cce/Documents/deepseek-harness/default-workspace",
+  "agentPreset": "standard",
+  "format": "DeepSeek Harness session log, v4, jsonl, zstd 压缩",
+  "note": "这是聊天记录原件（压缩）。解压后是 JSONL，每行一个事件。"
+}
