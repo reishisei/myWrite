@@ -1,2 +1,4 @@
 .DS_Store
 ._*
+# 解压出来的会话原件很大，只进压缩包，不进 git
+会话存档/session.v4.jsonl
